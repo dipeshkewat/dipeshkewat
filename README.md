@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>Hi, I'm **Dipesh Mangaru Kewat** — a 3rd-year Computer Engineering student passionate about building real-world tech solutions.<br>
+<br><br>Hi, I'm **Dipesh Mangaru Kewat** — Final year Computer Engineering student passionate about building real-world tech solutions.<br>
 <br>💻 I enjoy developing **full-stack applications**, experimenting with **AI/ML systems**, and turning ideas into practical software products.<br>
 <br>🚀 I enjoy working on projects that combine **mobile development, backend systems, and machine learning** to create intelligent and scalable applications. I like exploring how technology can solve real-world problems and improve user experiences.<br>
 
